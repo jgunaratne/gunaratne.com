@@ -25,112 +25,78 @@ export default function PodPalPrivacy() {
             />
             <h1 className="text-3xl font-bold">PodPal — Privacy Policy</h1>
           </div>
-          <p className="text-gray-500 mb-8 italic text-sm">Last Updated: June 24, 2026</p>
+          <p className="text-gray-500 mb-8 italic text-sm">Last Updated: December 23, 2026</p>
 
           <div className="space-y-6 leading-relaxed text-gray-700">
             <p>
-              PodPal is an AI podcast player that transcribes, summarizes, and lets you chat
-              with podcast episodes. This policy explains what data is collected, how it is used,
-              and the choices you have.
+              PodPal is built with privacy as a core principle. We never sell your data and we
+              never use advertising or third-party tracking SDKs. There are no accounts, and we
+              have no server that stores your data: your favorites, transcripts, and settings stay
+              on your device. Optional AI features run on your own Gemini API key.
             </p>
-
-            <h2 className="text-xl font-bold text-gray-900 mt-10">Account &amp; Authentication</h2>
             <p>
-              An account is optional — PodPal can be used as a guest without signing in.
-              Guests can provide their own Gemini API key to use AI features. If you choose
-              to sign in with Apple or Google, authentication is handled by Google Firebase.
-              We store your account identifier and, when your provider shares them, your email
-              and display name. These are used to manage your account and subscription status.
-              Signing in is required to use the built-in AI and to subscribe to PodPal Pro.
+              This policy covers PodPal 2.0 and later. If you use an older version, see Earlier
+              Versions below.
             </p>
 
             <h2 className="text-xl font-bold text-gray-900 mt-10">On-Device Transcription</h2>
             <p>
-              Episode transcription runs entirely on your device using Apple's Speech framework
-              (SFSpeechRecognizer). No audio ever leaves your phone. On-device recognition requires
-              iPhone 12 or newer (A14 chip or later).
+              Episode transcription runs entirely on your device using Apple's Speech framework.
+              The audio isn't uploaded to make a transcript.
             </p>
 
-            <h2 className="text-xl font-bold text-gray-900 mt-10">AI Features (Summaries, Chat, Quiz, Voice Mode)</h2>
+            <h2 className="text-xl font-bold text-gray-900 mt-10">AI Features</h2>
             <p>
-              When you use AI summaries, chat, quizzes, or Voice Mode, the relevant episode
-              transcript text and your messages are sent to an AI provider to generate a response.
-            </p>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>
-                <strong>PodPal Pro subscribers (signed in):</strong> AI features are powered
-                by Google's Gemini models through the Firebase AI Logic SDK. Voice Mode uses
-                Gemini Live for real-time conversation. No personal API key is needed — the app
-                authenticates through Firebase.
-              </li>
-              <li>
-                <strong>Free tier (signed in):</strong> AI features work on your first 3 podcasts
-                at no cost, using the same Firebase-backed infrastructure as subscribers.
-              </li>
-              <li>
-                <strong>Bring your own API key (signed in or guest):</strong> If you provide your
-                own Gemini API key, requests are sent directly from your device to Google. In that
-                case, we do not store your transcripts or AI-generated content on our backend.
-                Your API key is stored securely in your device's Keychain and is never sent to
-                or stored by us.
-              </li>
-            </ul>
-
-            <h2 className="text-xl font-bold text-gray-900 mt-10">Data Stored on Our Backend</h2>
-            <p>
-              To make the app faster and reduce repeated work, transcripts and AI-generated
-              content (summaries and episode character profiles) are saved to our backend
-              (Google Firestore) and may be reused by other users viewing the same episode.
-              This shared content is keyed to the episode, not displayed alongside your profile,
-              though a reference to the contributing account is retained internally.
-            </p>
-            <p>
-              When you are signed in, we also store basic usage metrics (such as the number of
-              podcasts you've used AI features on) and your PodPal Pro subscription status.
-              Guests have no account, so this information is not stored on our backend.
+              When you use chat, quizzes, shorter episodes, or Talk, the relevant episode
+              transcript text and your questions (and your voice, in Talk) are sent directly from
+              your device to Google, and are governed by Google's privacy policy. Before the first
+              call about an episode, about a minute of the episode's audio is also sent, to choose
+              one of Google's voices that sounds like the host. On Google's free tier, Google may
+              use this content to improve its products.
             </p>
 
-            <h2 className="text-xl font-bold text-gray-900 mt-10">Subscriptions &amp; Payments</h2>
+            <h2 className="text-xl font-bold text-gray-900 mt-10">Your API Key</h2>
             <p>
-              PodPal Pro is a $4.99/month auto-renewable subscription processed entirely by
-              Apple through the App Store. We do not receive or store your payment details.
-              You can manage or cancel your subscription at any time through your device's
-              Settings → Subscriptions.
+              Your Gemini API key is stored securely on your device and is only sent to Google. We
+              never receive it.
+            </p>
+
+            <h2 className="text-xl font-bold text-gray-900 mt-10">Podcast Directory</h2>
+            <p>
+              Podcast search, charts, and artwork come from Apple, and episodes come from each
+              podcast's own host. Like any website, they can see your IP address when your device
+              connects to them.
             </p>
 
             <h2 className="text-xl font-bold text-gray-900 mt-10">No Advertising or Tracking</h2>
             <p>
-              We do not use advertising frameworks, third-party tracking tools, or analytics SDKs.
-              We do not sell your personal data.
+              We do not use advertising frameworks or third-party tracking tools, and we do not
+              sell your personal data.
             </p>
 
-            <h2 className="text-xl font-bold text-gray-900 mt-10">Account &amp; Data Deletion</h2>
+            <h2 className="text-xl font-bold text-gray-900 mt-10">Deleting Your Data</h2>
             <p>
-              You can delete your account at any time from within PodPal, or by{' '}
-              <Link to="/contact" className="text-blue-600 hover:underline">contacting us</Link>.
-              Deleting your account removes your account record, usage data, and subscription
-              information from our backend. Shared episode transcripts that are no longer linked
-              to your account may be retained so the app continues to work for other users.
+              Deleting PodPal removes your favorites, transcripts, and downloads. To remove your
+              API key as well, clear it in Settings first.
+            </p>
+
+            <h2 className="text-xl font-bold text-gray-900 mt-10">Earlier Versions</h2>
+            <p>
+              Versions before 2.0 offered optional sign-in and a subscription, PodPal Pro. If you
+              signed in, those versions used Google Firebase to store your account identifier,
+              your email and name when shared, basic usage counts, and your subscription status.
+              Transcripts and AI-generated content could also be stored there and reused for other
+              people viewing the same episode. Apple handled all payments.
+            </p>
+            <p>
+              If you created an account and want its data deleted,{' '}
+              <Link to="/contact" className="text-blue-600 hover:underline">contact us</Link>.
             </p>
 
             <h2 className="text-xl font-bold text-gray-900 mt-10">Third-Party Services</h2>
-            <p>PodPal relies on the following third-party services:</p>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>
-                <strong>Google Firebase</strong> — authentication, data storage (Firestore),
-                and AI model access via Firebase AI Logic SDK
-              </li>
-              <li>
-                <strong>Google Gemini</strong> — AI summaries, chat, quiz generation, and
-                Voice Mode conversations
-              </li>
-              <li>
-                <strong>Apple</strong> — on-device speech recognition, subscription billing,
-                and Sign in with Apple
-              </li>
-            </ul>
             <p>
-              Each service's handling of data is governed by their respective privacy policies.
+              If you add an API key, PodPal uses Google's Gemini models. Google's handling of data
+              is governed by its privacy policy.
             </p>
 
             <h2 className="text-xl font-bold text-gray-900 mt-10">Children</h2>
@@ -141,8 +107,8 @@ export default function PodPalPrivacy() {
 
             <h2 className="text-xl font-bold text-gray-900 mt-10">Changes to This Policy</h2>
             <p>
-              We may update this policy from time to time. Changes will be posted on this page
-              with an updated date.
+              We may update this policy from time to time. Changes will be reflected in the app
+              and on this page.
             </p>
 
             <hr className="my-8 border-gray-200" />
