@@ -1,0 +1,19 @@
+[Unit]
+Description=PodPal App Review access
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/node /opt/podpal-review/server.mjs
+LoadCredential=config.json:/etc/podpal-review/config.json
+Environment=PORT=8791
+DynamicUser=yes
+Restart=on-failure
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateDevices=yes
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_UNIX
+
+[Install]
+WantedBy=multi-user.target
