@@ -94,7 +94,7 @@ export default function Home() {
               className="inline-block hover:opacity-80 transition"
             >
               <img
-                src="/cast-chat-icon.png"
+                src="/podpal-icon.png"
                 alt="PodPal App Icon"
                 className="w-20 h-20 rounded-2xl mb-8 shadow-lg"
               />
@@ -133,8 +133,8 @@ export default function Home() {
                 <div className="bg-black rounded-[2.5rem] overflow-hidden">
                   {/* Screenshot */}
                   <img
-                    src="/cast-chat.png"
-                    alt="PodPal Screenshot"
+                    src="/podpal.jpg"
+                    alt="PodPal playing an episode of Money for Couples"
                     className="w-full rounded-[2.25rem]"
                   />
                 </div>

@@ -19,7 +19,7 @@ export default function PodPalPrivacy() {
         <div className="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-sm">
           <div className="flex items-center gap-4 mb-2">
             <img
-              src="/cast-chat-icon.png"
+              src="/podpal-icon.png"
               alt="PodPal icon"
               className="w-14 h-14 rounded-2xl shadow-sm"
             />
@@ -59,6 +59,11 @@ export default function PodPalPrivacy() {
             <p>
               Your Gemini API key is stored securely on your device and is only sent to Google. We
               never receive it.
+            </p>
+            <p>
+              Apple's app reviewers can enter a review code instead of a key. PodPal sends the code
+              to our server, which lends the app a key and logs the time and IP address. If you
+              use your own key, PodPal never contacts our server.
             </p>
 
             <h2 className="text-xl font-bold text-gray-900 mt-10">Podcast Directory</h2>

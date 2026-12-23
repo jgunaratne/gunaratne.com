@@ -19,7 +19,7 @@ export default function CastChatPrivacy() {
         <div className="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-sm">
           <div className="flex items-center gap-4 mb-2">
             <img
-              src="/cast-chat-icon.png"
+              src="/podpal-icon.png"
               alt="Cast Chat icon"
               className="w-14 h-14 rounded-2xl shadow-sm"
             />

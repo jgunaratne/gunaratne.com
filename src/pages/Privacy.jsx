@@ -33,7 +33,7 @@ export default function Privacy() {
                 className="flex items-center gap-4 p-5 rounded-2xl border border-gray-100 hover:border-blue-200 hover:bg-blue-50/50 transition"
               >
                 <img
-                  src="/cast-chat-icon.png"
+                  src="/podpal-icon.png"
                   alt="PodPal icon"
                   className="w-12 h-12 rounded-xl shadow-sm"
                 />
