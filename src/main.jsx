@@ -8,6 +8,7 @@ import PodPalPrivacy from './pages/PodPalPrivacy.jsx'
 import HanziMatchPrivacy from './pages/HanziMatchPrivacy.jsx'
 import RecallTutorPrivacy from './pages/RecallTutorPrivacy.jsx'
 import ZoneboroughPrivacy from './pages/ZoneboroughPrivacy.jsx'
+import PageReaderPrivacy from './pages/PageReaderPrivacy.jsx'
 import Support from './pages/Support.jsx'
 import Contact from './pages/Contact.jsx'
 
@@ -22,6 +23,7 @@ createRoot(document.getElementById('root')).render(
         <Route path="/hanzi-match/privacy" element={<HanziMatchPrivacy />} />
         <Route path="/recall-tutor/privacy" element={<RecallTutorPrivacy />} />
         <Route path="/zoneborough/privacy" element={<ZoneboroughPrivacy />} />
+        <Route path="/page-reader/privacy" element={<PageReaderPrivacy />} />
         <Route path="/support" element={<Support />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
