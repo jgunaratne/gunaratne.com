@@ -142,14 +142,14 @@ export default function Home() {
       {/* Hero Section */}
       <header className="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12 py-24 md:py-32">
         <div className="max-w-3xl lg:max-w-4xl">
-          <h1 className="text-5xl md:text-7xl font-semibold mb-8 tracking-[-0.035em] leading-[1.05] text-balance text-slate-900">
+          <h1 className="text-5xl md:text-7xl font-semibold mb-8 tracking-[-0.025em] leading-[1.05] text-balance text-slate-900">
             Apps to <span className="text-orange-600">learn</span>,{' '}
             <span className="text-sky-600">listen</span>, and{' '}
             <span className="text-teal-600">play</span>.
           </h1>
-          <p className="text-xl md:text-2xl font-normal tracking-tight text-gray-500 leading-relaxed">
-            We're Junius and Lindsay, independent app designers and developers in
-            Seattle building calm, carefully crafted apps you'll actually enjoy
+          <p className="text-xl md:text-2xl font-normal text-gray-500 leading-relaxed">
+            We’re Junius and Lindsay, independent app designers and developers in
+            Seattle building calm, carefully crafted apps you’ll actually enjoy
             using.
           </p>
         </div>
