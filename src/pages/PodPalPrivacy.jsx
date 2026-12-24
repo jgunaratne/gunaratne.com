@@ -61,11 +61,6 @@ export default function PodPalPrivacy() {
               Your Gemini API key is stored securely on your device and is only sent to Google. We
               never receive it.
             </p>
-            <p>
-              Apple's app reviewers can enter a review code instead of a key. PodPal sends the code
-              to our server, which lends the app a key and logs the time and IP address. If you
-              use your own key, PodPal never contacts our server.
-            </p>
 
             <h2 className="text-xl font-bold text-gray-900 mt-10">Podcast Directory</h2>
             <p>
