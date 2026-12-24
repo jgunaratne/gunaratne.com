@@ -92,6 +92,22 @@ export default function Privacy() {
                 </div>
                 <span className="ml-auto text-blue-600 text-lg">→</span>
               </Link>
+
+              <Link
+                to="/page-reader/privacy"
+                className="flex items-center gap-4 p-5 rounded-2xl border border-gray-100 hover:border-blue-200 hover:bg-blue-50/50 transition"
+              >
+                <img
+                  src="/page-reader-icon.webp"
+                  alt="Page Reader icon"
+                  className="w-12 h-12 rounded-xl shadow-sm"
+                />
+                <div>
+                  <h2 className="text-lg font-bold text-gray-900">Page Reader</h2>
+                  <p className="text-sm text-gray-500">Photograph a page and hear it read aloud</p>
+                </div>
+                <span className="ml-auto text-blue-600 text-lg">→</span>
+              </Link>
             </div>
 
             <hr className="my-8 border-gray-200" />
