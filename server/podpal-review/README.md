@@ -27,3 +27,20 @@ systemctl daemon-reload
 ```
 
 `nginx.conf` goes inside the `gunaratne.com` server block, before `location /`.
+
+## Recall Tutor
+
+Recall Tutor has the same thing, with its own code, key and service. The code starts with `RECALL`
+and the address is `https://gunaratne.com/recall-tutor/review`. Use `recalltutor-review on` and
+`recalltutor-review off`. Turning one app off doesn't affect the other.
+
+```bash
+install -d /opt/recalltutor-review
+install -m 755 server.mjs admin.mjs /opt/recalltutor-review/
+printf '#!/bin/sh\nAPP=recalltutor exec /opt/recalltutor-review/admin.mjs "$@"\n' > /usr/local/bin/recalltutor-review
+chmod 755 /usr/local/bin/recalltutor-review
+install -m 644 recalltutor-review.service /etc/systemd/system/
+systemctl daemon-reload
+```
+
+`nginx-recalltutor.conf` goes next to PodPal's.

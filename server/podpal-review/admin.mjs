@@ -8,8 +8,14 @@ import process from 'node:process'
 import { createInterface } from 'node:readline'
 import { Writable } from 'node:stream'
 
-const DIR = process.env.CONFIG_DIR ?? '/etc/podpal-review'
-const SERVICE = 'podpal-review.service'
+const APPS = {
+  podpal: { name: 'PodPal', prefix: 'PODPAL' },
+  recalltutor: { name: 'Recall Tutor', prefix: 'RECALL' },
+}
+const APP = process.env.APP ?? 'podpal'
+const { name, prefix } = APPS[APP]
+const DIR = process.env.CONFIG_DIR ?? `/etc/${APP}-review`
+const SERVICE = `${APP}-review.service`
 const DAYS = 30
 // No 0, 1, I, L, O or U, which are easy to misread.
 const ALPHABET = '23456789ABCDEFGHJKMNPQRSTVWXYZ'
@@ -38,7 +44,7 @@ async function on() {
     console.error('That doesn’t look like a Gemini key. Nothing was changed.')
     process.exit(1)
   }
-  const code = 'PODPAL' + Array.from({ length: 20 }, () => ALPHABET[randomInt(ALPHABET.length)]).join('')
+  const code = prefix + Array.from({ length: 20 }, () => ALPHABET[randomInt(ALPHABET.length)]).join('')
   const salt = randomBytes(16)
   const expires = new Date(Date.now() + DAYS * 24 * 60 * 60 * 1000).toISOString()
   mkdirSync(DIR, { recursive: true, mode: 0o700 })
@@ -48,9 +54,9 @@ async function on() {
   systemctl('restart', SERVICE)
   console.log(`
 App Review access is on until ${expires.slice(0, 10)}.
-Review code: PODPAL-${code.slice(6).match(/.{5}/g).join('-')}
+Review code: ${prefix}-${code.slice(prefix.length).match(/.{5}/g).join('-')}
 
-The code isn’t saved anywhere. Try it in PodPal, then put it in the App Review notes.`)
+The code isn’t saved anywhere. Try it in ${name}, then put it in the App Review notes.`)
 }
 
 function off() {
@@ -62,7 +68,7 @@ function off() {
 const commands = { on, off }
 const command = commands[process.argv[2]]
 if (!command) {
-  console.error('Usage: podpal-review on | off')
+  console.error(`Usage: ${APP}-review on | off`)
   process.exit(1)
 }
 await command()

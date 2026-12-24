@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import process from 'node:process'
 
-const PATH = '/podpal/review'
+const PATH = process.env.REVIEW_PATH ?? '/podpal/review'
 const PORT = Number(process.env.PORT ?? 8791)
 const MAX_BODY = 1024
 const MAX_FAILURES = 10

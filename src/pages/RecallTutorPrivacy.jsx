@@ -59,6 +59,11 @@ export default function RecallTutorPrivacy() {
               Your Gemini API key is stored securely on your device and is only sent to Google. We
               never receive it.
             </p>
+            <p>
+              Apple's app reviewers can enter a review code instead of a key. Recall Tutor sends the
+              code to our server, which lends the app a key and logs the time and IP address. If you
+              use your own key, Recall Tutor never contacts our server.
+            </p>
 
             <h2 className="text-xl font-bold text-gray-900 mt-10">Deleting Your Data</h2>
             <p>
