@@ -198,6 +198,44 @@ export default function Home() {
               </div>
             </div>
           </div>
+
+          {/* Zoneborough */}
+          <div className="app-card bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-sm">
+            <img
+              src="/zoneborough-icon.png"
+              alt="Zoneborough App Icon"
+              className="w-20 h-20 rounded-2xl mb-8 shadow-lg"
+            />
+            <h3 className="text-2xl font-semibold mb-3">Zoneborough</h3>
+            <p className="text-gray-500 mb-8 text-lg font-normal tracking-tight leading-relaxed">
+              A calm city builder for iPhone and iPad. Lay streets, zone
+              neighborhoods, dig a subway, and grow a small harbor town into a
+              skyline. No ads, no account, and it works offline.
+            </p>
+            <div className="flex flex-wrap gap-4 items-center">
+              <div className="flex gap-4 text-sm">
+                <a href="/zoneborough/privacy" className="text-blue-600 hover:underline">Privacy</a>
+                <a href="/support" className="text-blue-600 hover:underline">Support</a>
+              </div>
+            </div>
+          </div>
+
+          {/* iPhone Screenshot */}
+          <div className="flex justify-center">
+            <div className="relative w-64 md:w-72">
+              {/* iPhone frame */}
+              <div className="bg-slate-900 rounded-[3rem] p-3 shadow-2xl">
+                <div className="bg-black rounded-[2.5rem] overflow-hidden">
+                  {/* Screenshot */}
+                  <img
+                    src="/zoneborough.jpg"
+                    alt="Zoneborough showing a harbor city at sunset"
+                    className="w-full rounded-[2.25rem]"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 

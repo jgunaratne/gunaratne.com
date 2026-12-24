@@ -18,7 +18,7 @@ export default function Privacy() {
       <div className="max-w-2xl mx-auto px-6 py-16">
         <div className="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-sm">
           <h1 className="text-3xl font-bold mb-4">Privacy Policy</h1>
-          <p className="text-gray-500 mb-8 italic text-sm">Last Updated: June 2026</p>
+          <p className="text-gray-500 mb-8 italic text-sm">Last Updated: December 2026</p>
 
           <div className="space-y-6 leading-relaxed text-gray-700">
             <p>
@@ -72,6 +72,22 @@ export default function Privacy() {
                 <div>
                   <h2 className="text-lg font-bold text-gray-900">Recall Tutor</h2>
                   <p className="text-sm text-gray-500">AI lectures, quizzes, and a live voice tutor</p>
+                </div>
+                <span className="ml-auto text-blue-600 text-lg">→</span>
+              </Link>
+
+              <Link
+                to="/zoneborough/privacy"
+                className="flex items-center gap-4 p-5 rounded-2xl border border-gray-100 hover:border-blue-200 hover:bg-blue-50/50 transition"
+              >
+                <img
+                  src="/zoneborough-icon.png"
+                  alt="Zoneborough icon"
+                  className="w-12 h-12 rounded-xl shadow-sm"
+                />
+                <div>
+                  <h2 className="text-lg font-bold text-gray-900">Zoneborough</h2>
+                  <p className="text-sm text-gray-500">Offline city builder — zero data collection</p>
                 </div>
                 <span className="ml-auto text-blue-600 text-lg">→</span>
               </Link>
