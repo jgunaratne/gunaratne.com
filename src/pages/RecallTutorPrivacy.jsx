@@ -25,105 +25,58 @@ export default function RecallTutorPrivacy() {
             />
             <h1 className="text-3xl font-bold">Recall Tutor — Privacy Policy</h1>
           </div>
-          <p className="text-gray-500 mb-8 italic text-sm">Last Updated: July 2026</p>
+          <p className="text-gray-500 mb-8 italic text-sm">Last Updated: December 24, 2026</p>
 
           <div className="space-y-6 leading-relaxed text-gray-700">
             <p>
-              Recall Tutor turns any topic into an AI-generated lecture with visual cards,
-              a recall quiz, and a live voice tutor. This policy explains what data is
-              collected, how it is used, and the choices you have.
+              Recall Tutor has no accounts, no advertising and no third-party tracking, and we have
+              no server that stores your data. Your lectures, quiz results and settings stay on your
+              device. The AI features run on your own Gemini API key.
+            </p>
+            <p>
+              This policy covers Recall Tutor 2.0 and later. If you use an older version, see Earlier
+              Versions below.
             </p>
 
-            <h2 className="text-xl font-bold text-gray-900 mt-10">Account &amp; Authentication</h2>
+            <h2 className="text-xl font-bold text-gray-900 mt-10">AI Features</h2>
             <p>
-              An account is optional — Recall Tutor can be used fully by supplying your own
-              Anthropic or Gemini API key, with no sign-in at all. If you choose to sign in
-              with Apple or Google, authentication is handled by Google Firebase. We store
-              your account identifier and, when your provider shares them, your email and
-              display name. Signing in is required only to use the built-in (no-key) tutor.
+              When you make a lecture, take a quiz, or create an illustration or video, your topic
+              and the lecture text are sent directly from your device to Google. To suggest new topics,
+              the app also sends the titles of recent ones. The voice tutor also sends the lecture
+              text, and your voice while Ask is on. Google's handling of this is governed by its
+              privacy policy. On Google's free tier, Google may use this content to improve its
+              products.
             </p>
-
-            <h2 className="text-xl font-bold text-gray-900 mt-10">AI Features (Lectures, Quizzes, Illustrations, Voice Tutor)</h2>
-            <p>
-              When you generate a lecture, quiz, illustration, or use the voice tutor, the
-              relevant topic, lecture text, and your questions are sent to an AI provider to
-              generate a response.
-            </p>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>
-                <strong>Built-in tutor (signed in):</strong> Powered by Google's Gemini models
-                through the Firebase AI Logic SDK. The voice tutor uses Gemini Live for
-                real-time conversation. No personal API key is needed — the app authenticates
-                through Firebase. Usage on this tier is limited to 3 free lectures, then
-                requires a Recall Tutor Pro subscription.
-              </li>
-              <li>
-                <strong>Bring your own API key (signed in or not):</strong> If you provide your
-                own Anthropic or Gemini API key, requests are sent directly from your device to
-                that provider. Your API key is stored securely in your device's Keychain and is
-                never sent to or stored by us.
-              </li>
-            </ul>
 
             <h2 className="text-xl font-bold text-gray-900 mt-10">Microphone</h2>
             <p>
-              Microphone access is used only when you tap to ask the voice tutor a spoken
-              question. Audio is streamed live to the active AI provider (Google Gemini) to
-              generate a response and is not stored by us.
+              The microphone is never used before you tap Ask, and nothing it picks up is sent while
+              Ask is off.
             </p>
 
-            <h2 className="text-xl font-bold text-gray-900 mt-10">Data Stored on Our Backend</h2>
+            <h2 className="text-xl font-bold text-gray-900 mt-10">Your API Key</h2>
             <p>
-              When you are signed in, we store your profile (email, display name), your
-              Recall Tutor Pro subscription status, and how many free lectures you've used —
-              in Google Cloud Firestore, scoped to your account only. This lets your usage and
-              subscription status survive a reinstall or a new device. If you never sign in,
-              no account data is stored on our backend at all.
+              Your Gemini API key is stored securely on your device and is only sent to Google. We
+              never receive it.
             </p>
 
-            <h2 className="text-xl font-bold text-gray-900 mt-10">Subscriptions &amp; Payments</h2>
+            <h2 className="text-xl font-bold text-gray-900 mt-10">Deleting Your Data</h2>
             <p>
-              Recall Tutor Pro is a $4.99/month auto-renewable subscription processed entirely
-              by Apple through the App Store. We do not receive or store your payment details.
-              You can manage or cancel your subscription at any time through your device's
-              Settings → Subscriptions.
+              Deleting Recall Tutor removes your lectures, quiz results, illustrations and videos. To
+              remove your API key as well, remove it in Settings first.
             </p>
 
-            <h2 className="text-xl font-bold text-gray-900 mt-10">No Advertising or Tracking</h2>
+            <h2 className="text-xl font-bold text-gray-900 mt-10">Earlier Versions</h2>
             <p>
-              We do not use advertising frameworks, third-party tracking tools, or analytics
-              SDKs. We do not sell your personal data.
+              Versions before 2.0 offered optional sign-in and a subscription, Recall Tutor Pro. If
+              you signed in, those versions used Google Firebase to store your account identifier,
+              your email and name when shared, your subscription status, and how many free lectures
+              you used. They could also send your topics and lectures to Anthropic or OpenAI, if you
+              added a key from them. Apple handled all payments.
             </p>
-
-            <h2 className="text-xl font-bold text-gray-900 mt-10">Account &amp; Data Deletion</h2>
             <p>
-              You can sign out at any time from within Recall Tutor, or{' '}
-              <Link to="/contact" className="text-blue-600 hover:underline">contact us</Link>
-              {' '}to have your account record, usage data, and subscription information
-              removed from our backend.
-            </p>
-
-            <h2 className="text-xl font-bold text-gray-900 mt-10">Third-Party Services</h2>
-            <p>Recall Tutor relies on the following third-party services:</p>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>
-                <strong>Google Firebase</strong> — authentication, data storage (Firestore),
-                and AI model access via Firebase AI Logic SDK
-              </li>
-              <li>
-                <strong>Google Gemini</strong> — AI lectures, quizzes, illustrations, and
-                voice tutor conversations
-              </li>
-              <li>
-                <strong>Anthropic</strong> — AI lectures, quizzes, and reactions, if you supply
-                your own Anthropic API key
-              </li>
-              <li>
-                <strong>Apple</strong> — subscription billing and Sign in with Apple
-              </li>
-            </ul>
-            <p>
-              Each service's handling of data is governed by their respective privacy policies.
+              If you created an account and want its data deleted,{' '}
+              <Link to="/contact" className="text-blue-600 hover:underline">contact us</Link>.
             </p>
 
             <h2 className="text-xl font-bold text-gray-900 mt-10">Children</h2>
