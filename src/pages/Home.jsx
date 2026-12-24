@@ -44,6 +44,15 @@ const apps = [
     description:
       'A calm city builder for iPhone and iPad. Lay streets, zone neighborhoods, dig a subway, and grow a small harbor town into a skyline.',
   },
+  {
+    name: 'Page Reader',
+    icon: '/page-reader-icon.webp',
+    screenshot: null,
+    appStore: null,
+    privacy: '/page-reader/privacy',
+    description:
+      'Take a photo of any page and hear it read aloud. Ask questions about what you’ve read with your voice, and keep your pages in a library on your iPhone.',
+  },
 ]
 
 function AppStoreBadge({ href, name }) {
@@ -108,16 +117,18 @@ function AppRow({ app, index }) {
         </div>
       </div>
 
-      <div className="flex justify-center">
-        <img
-          src={app.screenshot}
-          alt={app.screenshotAlt}
-          loading={index === 0 ? 'eager' : 'lazy'}
-          width="750"
-          height="1631"
-          className="w-60 md:w-72 h-auto rounded-[2.5rem] shadow-2xl shadow-black/20 ring-1 ring-black/5"
-        />
-      </div>
+      {app.screenshot && (
+        <div className="flex justify-center">
+          <img
+            src={app.screenshot}
+            alt={app.screenshotAlt}
+            loading={index === 0 ? 'eager' : 'lazy'}
+            width="750"
+            height="1631"
+            className="w-60 md:w-72 h-auto rounded-[2.5rem] shadow-2xl shadow-black/20 ring-1 ring-black/5"
+          />
+        </div>
+      )}
     </article>
   )
 }
