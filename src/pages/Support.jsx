@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Footer from '../components/Footer'
+import { ArrowLeft } from '../components/Icons'
 
 export default function Support() {
   return (
@@ -9,8 +10,8 @@ export default function Support() {
           <Link to="/" className="text-xl font-bold tracking-tight text-slate-800">
             Gunaratne
           </Link>
-          <Link to="/" className="text-sm text-gray-500 hover:text-blue-600 transition">
-            <i className="fas fa-arrow-left mr-2"></i>Back to Home
+          <Link to="/" className="inline-flex items-center gap-2 text-sm text-gray-500 hover:text-blue-600 transition">
+            <ArrowLeft />Back to Home
           </Link>
         </div>
       </nav>

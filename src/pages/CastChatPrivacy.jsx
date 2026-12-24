@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Footer from '../components/Footer'
+import { ArrowLeft } from '../components/Icons'
 
 export default function CastChatPrivacy() {
   return (
@@ -9,8 +10,8 @@ export default function CastChatPrivacy() {
           <Link to="/" className="text-xl font-bold tracking-tight text-slate-800">
             Gunaratne
           </Link>
-          <Link to="/" className="text-sm text-gray-500 hover:text-blue-600 transition">
-            <i className="fas fa-arrow-left mr-2"></i>Back to Home
+          <Link to="/" className="inline-flex items-center gap-2 text-sm text-gray-500 hover:text-blue-600 transition">
+            <ArrowLeft />Back to Home
           </Link>
         </div>
       </nav>
@@ -19,7 +20,7 @@ export default function CastChatPrivacy() {
         <div className="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-sm">
           <div className="flex items-center gap-4 mb-2">
             <img
-              src="/podpal-icon.png"
+              src="/podpal-icon.webp"
               alt="Cast Chat icon"
               className="w-14 h-14 rounded-2xl shadow-sm"
             />

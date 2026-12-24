@@ -1,29 +1,63 @@
 @import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+@theme {
+  --font-sans: "Inter Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light dark;
+}
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display",
-    "Helvetica Neue", Helvetica, Arial, sans-serif;
-  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 /* Ensure all focus rings are blue */
-*:focus {
-  outline-color: #3b82f6;
-}
-
+*:focus,
 *:focus-visible {
   outline-color: #3b82f6;
 }
 
-.app-card {
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
+/*
+ * Dark mode: follow the system setting by remapping the neutral and accent
+ * palette, so every page picks it up without per-element dark: variants.
+ * Neutrals invert (white surfaces become near-black, gray-900 text becomes
+ * near-white); accents shift to their lighter shades for contrast.
+ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-white: #111113;
+    --color-black: #000;
 
-.app-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
-}
+    --color-gray-50: #09090b;
+    --color-gray-100: #1f1f23;
+    --color-gray-200: #2c2c31;
+    --color-gray-300: #3f3f46;
+    --color-gray-400: #71717a;
+    --color-gray-500: #a1a1aa;
+    --color-gray-600: #c4c4cc;
+    --color-gray-700: #d4d4d8;
+    --color-gray-800: #e4e4e7;
+    --color-gray-900: #f4f4f5;
+    --color-gray-950: #fafafa;
 
-.seattle-gradient {
-  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    --color-slate-700: #cbd5e1;
+    --color-slate-800: #e2e8f0;
+    --color-slate-900: #f1f5f9;
+
+    --color-blue-50: #0b1a33;
+    --color-blue-200: #1e3a8a;
+    --color-blue-500: #60a5fa;
+    --color-blue-600: #60a5fa;
+    --color-green-600: #4ade80;
+    --color-orange-600: #fb923c;
+    --color-sky-600: #38bdf8;
+    --color-teal-600: #2dd4bf;
+  }
 }

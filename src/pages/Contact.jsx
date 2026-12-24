@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Footer from '../components/Footer'
+import { ArrowLeft, Send, Clock, Shield } from '../components/Icons'
 
 export default function Contact() {
   return (
@@ -9,8 +10,8 @@ export default function Contact() {
           <Link to="/" className="text-xl font-bold tracking-tight text-slate-800">
             Gunaratne
           </Link>
-          <Link to="/" className="text-sm text-gray-500 hover:text-blue-600 transition">
-            <i className="fas fa-arrow-left mr-2"></i>Back to Home
+          <Link to="/" className="inline-flex items-center gap-2 text-sm text-gray-500 hover:text-blue-600 transition">
+            <ArrowLeft />Back to Home
           </Link>
         </div>
       </nav>
@@ -103,7 +104,7 @@ export default function Contact() {
               type="submit"
               className="w-full py-3 rounded-lg bg-slate-900 text-white font-medium text-sm hover:bg-slate-700 transition-colors flex items-center justify-center gap-2"
             >
-              <i className="fas fa-paper-plane"></i>
+              <Send />
               Send Message
             </button>
           </form>
@@ -111,14 +112,14 @@ export default function Contact() {
 
         <div className="grid grid-cols-2 gap-4 mt-6">
           <div className="p-5 rounded-xl border border-gray-100 bg-white shadow-sm text-center">
-            <i className="fas fa-clock text-2xl text-blue-600 mb-2"></i>
+            <Clock className="w-6 h-6 mx-auto text-blue-600 mb-2" />
             <h3 className="text-sm font-semibold mb-1">Response Time</h3>
             <p className="text-xs text-gray-500 leading-relaxed">
               We typically respond within 1-2 business days
             </p>
           </div>
           <div className="p-5 rounded-xl border border-gray-100 bg-white shadow-sm text-center">
-            <i className="fas fa-shield-alt text-2xl text-green-600 mb-2"></i>
+            <Shield className="w-6 h-6 mx-auto text-green-600 mb-2" />
             <h3 className="text-sm font-semibold mb-1">Privacy</h3>
             <p className="text-xs text-gray-500 leading-relaxed">
               Your information is never shared with third parties

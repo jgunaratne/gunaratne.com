@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Footer from '../components/Footer'
+import { ArrowLeft } from '../components/Icons'
 
 export default function Privacy() {
   return (
@@ -9,8 +10,8 @@ export default function Privacy() {
           <Link to="/" className="text-xl font-bold tracking-tight text-slate-800">
             Gunaratne
           </Link>
-          <Link to="/" className="text-sm text-gray-500 hover:text-blue-600 transition">
-            <i className="fas fa-arrow-left mr-2"></i>Back to Home
+          <Link to="/" className="inline-flex items-center gap-2 text-sm text-gray-500 hover:text-blue-600 transition">
+            <ArrowLeft />Back to Home
           </Link>
         </div>
       </nav>
@@ -33,7 +34,7 @@ export default function Privacy() {
                 className="flex items-center gap-4 p-5 rounded-2xl border border-gray-100 hover:border-blue-200 hover:bg-blue-50/50 transition"
               >
                 <img
-                  src="/podpal-icon.png"
+                  src="/podpal-icon.webp"
                   alt="PodPal icon"
                   className="w-12 h-12 rounded-xl shadow-sm"
                 />
@@ -49,7 +50,7 @@ export default function Privacy() {
                 className="flex items-center gap-4 p-5 rounded-2xl border border-gray-100 hover:border-blue-200 hover:bg-blue-50/50 transition"
               >
                 <img
-                  src="/AppIcon.png"
+                  src="/hanzi-match-icon.webp"
                   alt="Hanzi Match icon"
                   className="w-12 h-12 rounded-xl shadow-sm"
                 />
@@ -65,7 +66,7 @@ export default function Privacy() {
                 className="flex items-center gap-4 p-5 rounded-2xl border border-gray-100 hover:border-blue-200 hover:bg-blue-50/50 transition"
               >
                 <img
-                  src="/recall-tutor-icon.png"
+                  src="/recall-tutor-icon.webp"
                   alt="Recall Tutor icon"
                   className="w-12 h-12 rounded-xl shadow-sm"
                 />
@@ -81,7 +82,7 @@ export default function Privacy() {
                 className="flex items-center gap-4 p-5 rounded-2xl border border-gray-100 hover:border-blue-200 hover:bg-blue-50/50 transition"
               >
                 <img
-                  src="/zoneborough-icon.png"
+                  src="/zoneborough-icon.webp"
                   alt="Zoneborough icon"
                   className="w-12 h-12 rounded-xl shadow-sm"
                 />
