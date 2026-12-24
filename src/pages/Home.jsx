@@ -47,7 +47,8 @@ const apps = [
   {
     name: 'Page Reader',
     icon: '/page-reader-icon.webp',
-    screenshot: null,
+    screenshot: '/page-reader.jpg',
+    screenshotAlt: 'Page Reader scanning and reading a book page aloud on iPhone',
     appStore: null,
     privacy: '/page-reader/privacy',
     description:
