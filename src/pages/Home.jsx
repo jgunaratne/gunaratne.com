@@ -148,9 +148,9 @@ export default function Home() {
             <span className="text-teal-600">play</span>.
           </h1>
           <p className="text-xl md:text-2xl font-normal text-gray-500 leading-relaxed">
-            We’re Junius and Lindsay, independent app designers and developers in
-            Seattle building calm, carefully crafted apps you’ll actually enjoy
-            using.
+            Calm, carefully crafted iPhone and iPad apps that help you learn
+            something new, get more from what you hear and read, and unwind, made
+            with respect for your time and attention.
           </p>
         </div>
       </header>
