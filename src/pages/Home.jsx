@@ -39,7 +39,7 @@ const apps = [
     icon: '/zoneborough-icon.webp',
     screenshot: '/zoneborough.webp',
     screenshotAlt: 'Zoneborough showing a harbor city at sunset',
-    appStore: null,
+    appStore: 'https://apps.apple.com/us/app/zoneborough-city-builder/id6851439009',
     privacy: '/zoneborough/privacy',
     description:
       'A calm city builder for iPhone and iPad. Lay streets, zone neighborhoods, dig a subway, and grow a small harbor town into a skyline.',
