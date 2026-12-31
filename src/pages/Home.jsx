@@ -54,6 +54,16 @@ const apps = [
     description:
       'Take a photo of any page and hear it read aloud. Ask questions about what you’ve read with your voice, and keep your pages in a library on your iPhone.',
   },
+  {
+    name: 'LoomPlay',
+    icon: '/loomplay-icon.jpg',
+    screenshot: '/loomplay-now-playing.jpg',
+    screenshotAlt: 'LoomPlay playing Coldplay - A Head Full of Dreams on iPhone',
+    appStore: 'https://apps.apple.com/us/app/loomplay/id6852868470',
+    privacy: '/privacy',
+    description:
+      'A clean, native music player for iPhone, iPad, and CarPlay. Stream directly from your Plex server or play local MP3, FLAC, M4A, OGG, and WAV files from your own audio library.',
+  },
 ]
 
 function AppStoreBadge({ href, name }) {
